@@ -1,0 +1,24 @@
+.container{
+    border: 1px solid rgba(0, 0, 0, 0.34);
+    border-radius: 12px;
+    overflow: hidden;
+}
+/* .d{
+    justify-content: center;
+    align-items: center;
+} */
+.b{
+    color: rgba(0, 0, 133, 0.888);
+    font-size: 22px;
+    margin-left: 110px;
+    font-family:sans-serif
+}
+.mb-3{
+ margin-left: 110px;
+ width: 1320px;
+}
+.create-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
